@@ -24,3 +24,14 @@ Note: No SOURCES.md existed in this repository before Dec 1, 2026. This file was
 - Date: Dec 1, 2026
 - Description: Empty doctor's office with a white coat on a chair and a stethoscope on a blank clipboard.
 - Previous version: replaced Dec 1, 2026.
+
+## Added Dec 1, 2026
+
+### photo-7789647.jpg (article4's own hero image)
+- File: images/photo-7789647.jpg
+- Source: https://www.pexels.com/photo/7789647/
+- Photographer: Ivan Babydov
+- License: Pexels License
+- Date: Dec 1, 2026
+- Description: Bright, empty exam/treatment room with a teal bed with a blue paper cover, white rolling cabinet and stool.
+- Note: Article4 previously shared article2's hero image (article2-doctor-mri.jpg); it now has its own distinct hero image. This photo is from the same Ivan Babydov clinic series as article2's hero (7789603) but shows a clearly different room.
